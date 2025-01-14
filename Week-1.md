@@ -58,3 +58,6 @@ options:
                         subdomaincenter, subdomainfinderc99, threatminer,
                         tomba, urlscan, virustotal, yahoo, zoomeye
 ```
+```
+root@kali:~# theHarvester -d <domain> -l <limit of results> -b <source>
+```
