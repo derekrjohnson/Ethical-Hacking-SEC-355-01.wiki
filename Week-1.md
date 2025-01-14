@@ -64,3 +64,30 @@ root@kali:~# theHarvester -d <domain> -l <limit of results> -b <source>
 ### Netcraft
 Netcraft is a tool used to find subdomains of a given domain.
 ![image](https://github.com/user-attachments/assets/92a49acf-f0de-4b5b-a2b6-e6c5b60471e8)
+
+### Metagoofil
+```
+Metagoofil Usage
+Metagoofil will search a domain (-d) for public files of specified type (-t)
+To keep it simple for our lab, we will limit to just the first 10 files found (-l)
+1. If in /home/student/Desktop, make a directory to store files
+a. ~$ mkdir metagoo_out
+2. Then run a command like the following (but change to a domain you are testing):
+a. ~$ sudo metagoofil -d champlain.edu -t pdf -l 10 -f
+metagoo_out/mydomainfiles.txt
+3. Time to do some scripting.
+a. Create a file called download.bash
+b. It will have the following content:
+#! /bin/bash
+input = “/home...<Your full location to this file>.../metagoo_out/mydomainfiles.txt”
+counter=0
+while read -r line
+do
+curl “${line}” -o “/home...<Your full location to this folder>.../${counter}.pdf”
+let counter++
+done < “${input}”
+This should download the list of files to your metagoo_out folder. If it does not, try =>
+--user-agent “Mozilla/5.0” with curl
+```
+### Google dorking 
+[Google Dorcking Guide](https://www.stationx.net/google-dorks-cheat-sheet/)
