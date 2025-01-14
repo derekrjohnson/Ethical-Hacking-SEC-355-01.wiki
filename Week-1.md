@@ -61,3 +61,6 @@ options:
 ```
 root@kali:~# theHarvester -d <domain> -l <limit of results> -b <source>
 ```
+### Netcraft
+Netcraft is a tool used to find subdomains of a given domain.
+![image](https://github.com/user-attachments/assets/92a49acf-f0de-4b5b-a2b6-e6c5b60471e8)
