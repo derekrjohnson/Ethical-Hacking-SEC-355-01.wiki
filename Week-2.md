@@ -19,3 +19,13 @@ The target then sends a connection reset back to kali.
 ### Deliverable 6
 ![image](https://github.com/user-attachments/assets/58fd4d87-2293-4d3f-8f51-991fe56e2ae5)
 
+### Code
+```
+# This is a ping sweep using normal ping
+for ip in 10.0.5.{2..50}; do ping -c 1 -W 1 $ip &> /dev/null && echo "$ip is up" >> sweep.txt; done 
+# This is a ping sweep using fping
+fping -a -g 10.0.5.2 10.0.5.50 2>/dev/null
+# This is a ping sweep using nmap
+nmap -n -vv -sn 10.0.5.2-50 2>/dev/null | grep -v 'host down' | grep -E -o '10.*'
+```
+
