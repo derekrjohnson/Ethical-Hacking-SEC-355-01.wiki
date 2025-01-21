@@ -1,1 +1,8 @@
-.
+# Activity 2.1 - Host Discovery
+
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/7a4f2865-a106-4f8e-bafe-3b08fbbc1702)
+
+### Delvierable 2
+![image](https://github.com/user-attachments/assets/fe678a77-7443-43a8-812f-71caf4e924f5)
+
