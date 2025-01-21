@@ -15,3 +15,7 @@
 ### Deliverable 5
 I noticed that nmap is using icmp and tcp. For the tcp handshake it is sending a syn and ack at the same time completing the handshake. 
 The target then sends a connection reset back to kali. 
+
+### Deliverable 6
+![image](https://github.com/user-attachments/assets/58fd4d87-2293-4d3f-8f51-991fe56e2ae5)
+
