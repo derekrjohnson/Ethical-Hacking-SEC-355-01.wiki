@@ -28,4 +28,6 @@ fping -a -g 10.0.5.2 10.0.5.50 2>/dev/null
 # This is a ping sweep using nmap
 nmap -n -vv -sn 10.0.5.2-50 2>/dev/null | grep -v 'host down' | grep -E -o '10.*'
 ```
-
+# Assignment 2.1 - Port Scanning 1
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/d135d4e5-e592-48c5-a911-ed01e532f284)
