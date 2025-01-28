@@ -31,3 +31,9 @@ nmap -n -vv -sn 10.0.5.2-50 2>/dev/null | grep -v 'host down' | grep -E -o '10.*
 # Assignment 2.1 - Port Scanning 1
 ### Deliverable 1
 ![image](https://github.com/user-attachments/assets/d135d4e5-e592-48c5-a911-ed01e532f284)
+
+### Deliverable 2
+![{414D25BC-28B4-40AC-840A-97A9F2601A57}](https://github.com/user-attachments/assets/1c98a147-4f39-4119-aa35-948cd3b8640e)
+![{02BD459D-4C84-41F0-8DA9-0CCD1DD3EB34}](https://github.com/user-attachments/assets/d98a2191-6b54-49d3-b9b2-c88faea8f1f6)
+
+
