@@ -23,5 +23,9 @@
 
 ### Deliverable 8 & 9
 [nmap guide](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Week-2#deliverable-10)
-
-
+nmap -sL --dns-server <dns server> <ip range> is the method used to return dns record data using nmap for a network range.
+Grep -v is the inverse to grep.
+Cut command is useful in pulling out specific data.
+```(seq <start> <end>)``` is how you can loop through a range of numbers.
+**Code**
+[https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/tree/main/week-3](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/tree/main/week-3)
