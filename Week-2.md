@@ -37,4 +37,18 @@ nmap -n -vv -sn 10.0.5.2-50 2>/dev/null | grep -v 'host down' | grep -E -o '10.*
 ![{02BD459D-4C84-41F0-8DA9-0CCD1DD3EB34}](https://github.com/user-attachments/assets/d98a2191-6b54-49d3-b9b2-c88faea8f1f6)
 [https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/tree/main/week-2](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/tree/main/week-2)
 
+### Deliverable 3
+/dev/tcp/<ip address>/<port> is a way which you can connect to a web server via TCP and send data to a specific port. This is why we use it
+in our homemade port scan.
+
+### Deliverable 4
+![{C2E396C4-4698-4472-BA06-5692C10A0428}](https://github.com/user-attachments/assets/f9d0933b-37ae-43cd-9813-8c5a34849cb1)
+
+### Deliverable 5
+![{E7924309-DEF3-4254-8EAB-FDAB0B1E1770}](https://github.com/user-attachments/assets/313e3bbb-bd8e-4c95-a169-aa2e4c9bdbd7)
+
+### Deliverable 6
+![{0FACA0FD-823C-48F6-A42B-D70D2D386804}](https://github.com/user-attachments/assets/01c995ff-b80a-4485-b991-06beb6c9424d)
+
+
 
