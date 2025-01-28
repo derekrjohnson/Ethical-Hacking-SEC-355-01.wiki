@@ -49,6 +49,7 @@ in our homemade port scan.
 
 ### Deliverable 6
 ![{0FACA0FD-823C-48F6-A42B-D70D2D386804}](https://github.com/user-attachments/assets/01c995ff-b80a-4485-b991-06beb6c9424d)
+First, nmap sends a TCP syn to 3389. The remote host returns a SYN, ACK. Then nmap sends a RST to reset the connection.
 
 
 
