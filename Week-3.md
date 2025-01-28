@@ -18,3 +18,10 @@
 ### Deliverable 6
 ![image](https://github.com/user-attachments/assets/f1e0242e-0aaa-4846-8dc9-d80939c8a98f)
 
+### Deliverable 7
+![image](https://github.com/user-attachments/assets/0ebea79f-9732-46f3-9ef7-ff4144bfbcfb)
+
+### Deliverable 8 & 9
+[nmap guide](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Week-2#deliverable-10)
+
+
