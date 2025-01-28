@@ -52,4 +52,10 @@ in our homemade port scan.
 First, nmap sends a TCP syn to 3389. The remote host returns a SYN, ACK. Then nmap sends a RST to reset the connection.
 The first scan does the same thing however, the ports are different.
 
+### Deliverable 7
+![{76EF9222-9F58-4C11-8565-BE3BB9F1EAE3}](https://github.com/user-attachments/assets/a2ac2897-9e2d-4f9b-a48e-6378d54b297e)
+
+### Deliverable 8
+[https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01)
+
 
