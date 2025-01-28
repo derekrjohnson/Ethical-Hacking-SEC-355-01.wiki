@@ -79,6 +79,60 @@ The first scan does the same thing however, the ports are different.
 ![{908CE297-4076-4383-9ED6-E3A8C5977D42}](https://github.com/user-attachments/assets/0f0f9f18-45b3-4fb2-b165-2bb1cc1fc0b7)
 
 ### Deliverable 7
+![{64B19B25-4920-425B-A33B-27C0AB29F124}](https://github.com/user-attachments/assets/eddc3a9c-de54-4e89-99e9-f835d2fb23ac)
 
+### Deliverable 8
+![{B798CE08-0C00-437B-8C87-4F974B15006B}](https://github.com/user-attachments/assets/8691026d-0f7c-4f38-b5cb-7b97389f1d57)
+
+### Deliverable 9
+![{1128C35D-8573-4482-8593-CF4E889F5FBF}](https://github.com/user-attachments/assets/ada9be27-9ead-49ee-97eb-944227f3030e)
+
+### Deliverable 10
+```
+# Perform a default scan (TCP SYN scan) on a target IP
+sudo nmap 10.0.5.31
+
+# Perform a TCP SYN scan on a specific port (e.g., port 22)
+sudo nmap -sS -p 22 10.0.5.31
+
+# Perform a TCP connect scan (full TCP handshake) on a specific port
+sudo nmap -sT -p 22 10.0.5.31
+
+# Perform a UDP scan on a specific port (e.g., port 53)
+sudo nmap -sU -p 53 10.0.5.31
+
+# Perform a service version detection scan
+sudo nmap -sV 10.0.5.31
+
+# Perform an OS detection scan
+sudo nmap -O 10.0.5.31
+
+# Perform a scan of all ports (1-65535)
+sudo nmap -p- 10.0.5.31
+
+# Perform a scan of a specific range of ports (e.g., 50 to 60)
+sudo nmap -p 50-60 10.0.5.31
+
+# Perform a scan of multiple specific ports (e.g., 22, 80, and 443)
+sudo nmap -p 22,80,443 10.0.5.31
+
+# Perform a scan with aggressive options (includes OS detection, version detection, script scanning, and traceroute)
+sudo nmap -A 10.0.5.31
+
+# Perform a scan with a specific timing template (1 is the slowest, 5 is the fastest)
+sudo nmap -T4 10.0.5.31
+
+# Perform a scan and save the output to a file in normal format
+sudo nmap -oN output.txt 10.0.5.31
+
+# Perform a scan and save the output to a file in XML format
+sudo nmap -oX output.xml 10.0.5.31
+
+# Perform a scan and save the output to a file in grepable format
+sudo nmap -oG output.gnmap 10.0.5.31
+
+# Perform a scan with a specific script (e.g., checking for HTTP methods)
+sudo nmap --script http-methods 10.0.5.31
+```
 
 
