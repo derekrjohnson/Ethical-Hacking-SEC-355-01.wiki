@@ -58,4 +58,18 @@ The first scan does the same thing however, the ports are different.
 ### Deliverable 8
 [https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01)
 
+# Assignment 2.2
+### Deliverable 1
+![{0FC2F8B3-C861-4D17-9DA8-A938A84B12DA}](https://github.com/user-attachments/assets/154a7fc8-df14-496d-90bd-8b05df32bf4d)
+![{984B131F-DA9A-41B1-9F6F-C9AC0A734D0C}](https://github.com/user-attachments/assets/31157387-23ea-4289-96ba-b997170dac15)
+
+### Deliverable 2
+![{B2B658E1-F6F0-4F53-A368-1EF49909C374}](https://github.com/user-attachments/assets/371b51f6-94d4-472e-9b9a-3252d39b09e9)
+
+### Deliverable 3
+![{4EEA34AC-EE8B-47A1-AF63-F881D7D9E38B}](https://github.com/user-attachments/assets/ea5fc82f-0fc4-4d62-ad34-bf104a707647)
+
+### Deliverable 4
+
+
 
