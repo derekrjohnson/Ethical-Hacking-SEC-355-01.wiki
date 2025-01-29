@@ -29,3 +29,9 @@ Cut command is useful in pulling out specific data.
 ```(seq <start> <end>)``` is how you can loop through a range of numbers.
 **Code**
 [https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/tree/main/week-3](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/tree/main/week-3)
+
+# Assignment 3.1 - Powershell and DNS
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/4ce5fb57-bca2-4f73-a02f-1991b11cb7af)
+
+
