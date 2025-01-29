@@ -37,4 +37,17 @@ Cut command is useful in pulling out specific data.
 ### Deliverable 2
 https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/blob/main/week-3/powershellDns.ps1
 
+# Assignment 3.2 - DNS uses TCP and UDP
+
+### Deliverable 1
+![{A99EA2FD-C752-4963-829E-2F55EE32B994}](https://github.com/user-attachments/assets/ae0b968e-8ea2-4b46-b246-f3b80311e7ee)
+
+### Deliverable 2
+![{6424342F-4A04-47A4-A18A-8C3B942DDCE3}](https://github.com/user-attachments/assets/6ad4089a-2618-4744-bee4-4fc09f95144e)
+
+### Deliverable 3
+
+
+
+
 
