@@ -34,4 +34,7 @@ Cut command is useful in pulling out specific data.
 ### Deliverable 1
 ![image](https://github.com/user-attachments/assets/4ce5fb57-bca2-4f73-a02f-1991b11cb7af)
 
+### Deliverable 2
+https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/blob/main/week-3/powershellDns.ps1
+
 
