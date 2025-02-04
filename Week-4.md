@@ -1,1 +1,2 @@
-.
+# Activity 4.1 - Exploiting Cupcake
+### Deliverable 1
