@@ -22,8 +22,7 @@ Shell Shock cgi-bin exploit on apache and remote code execution with ssh.
 ![{78C696EC-3CAD-4B55-8538-FD6D722E4A28}](https://github.com/user-attachments/assets/83dafae0-8c8a-4f1a-8abe-56379ed1852f)
 
 ### Deliverable 8
-![{25A129CE-900C-4DC9-89B2-362C70A225EE}](https://github.com/user-attachments/assets/9c73a13d-6518-466e-b4b1-deeabd7ab738)
-![{89AA95BC-C37D-4C17-8246-8309EFB23B43}](https://github.com/user-attachments/assets/fd7edcfb-d2b3-4403-8125-ecff1de354b9)
+![{0CF66E7F-A72E-4E0B-B615-E1D2ECE59175}](https://github.com/user-attachments/assets/5d845a6e-ebbe-4770-ab23-d3e9b44bded6)
 
 ### Deliverable 9
 
