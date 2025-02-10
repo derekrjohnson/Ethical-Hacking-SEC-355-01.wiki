@@ -75,4 +75,3 @@ gcc 40839.c -o cow -lpthread -lcrypt
 ```
 
 
-
