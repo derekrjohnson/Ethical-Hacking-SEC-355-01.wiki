@@ -6,3 +6,21 @@
 ### Wiki
 ![image](https://github.com/user-attachments/assets/a9072bbc-35b9-47bc-8296-915c52482b4b)
 
+### Deliverable 2
+
+### Deliverable 3
+
+### Deliverable 4
+
+### Deliverable 5 - http cracking
+**Bilbo**
+![image](https://github.com/user-attachments/assets/aa471f6c-44ed-4cc9-9bc1-cde6174932ef)
+
+**Frodo**
+
+### Deliverable 6 - SSH cracking
+
+### Deliverable 7 - Tech Journal
+
+### Deliverable 8 - Reflection
+
