@@ -4,6 +4,7 @@
 ![{0FDD458E-EDA9-4E73-8C7B-651AC9C9D467}](https://github.com/user-attachments/assets/c2d68241-10d1-4d25-af8a-c696e753ef33)
 
 ### Deliverable 2
+![image](https://github.com/user-attachments/assets/f3c2345a-e72a-44ab-b4e1-8f0c7b486a22)
 
 ### Deliverable 3
 
