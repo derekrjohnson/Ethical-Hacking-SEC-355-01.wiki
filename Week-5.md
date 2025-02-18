@@ -19,6 +19,9 @@
 **Frodo**
 ![image](https://github.com/user-attachments/assets/8cccc242-11d2-49fb-a285-6b96ff704285)
 
+**Samwise**
+![image](https://github.com/user-attachments/assets/8621b65f-a4df-4108-8063-2f57f101dc30)
+
 ### Deliverable 6 - SSH cracking
 
 ### Deliverable 7 - Tech Journal
