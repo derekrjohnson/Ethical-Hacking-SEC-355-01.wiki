@@ -25,6 +25,26 @@
 ### Deliverable 6 - SSH cracking
 
 ### Deliverable 7 - Tech Journal
+```
+# NMAP scan for TCP ports 
+nmap -sV 10.0.5.21
+
+# CEWL
+cewl http://10.0.5.21/bios/<target> | grep -E '^[A-Z][a-z]+$' > [output file]
+
+# rsmangler
+rsmangler -f <input file> -o <output file>
+
+# hydra
+
+# HTTP
+hydra -l "<username>" -P "<password file>" http-post://<ip>/<page>
+
+# SSH
+hydra -l "<username>" -P "<password text file>" <IP> ssh
+```
+
+[rsmanflger_script.sh](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/blob/main/week-5/rsmangler_script.sh)
 
 ### Deliverable 8 - Reflection
-
+It was very difficult getting a word list to use with hydra that was small enough to not crash my system. The process of making the wordlists and trying to crack the passwords were very repetitive. However, I did use a bash script to create my mangled wordlists in an automated fashion. SSH took to long and I did not have the time to get that deliverable.
