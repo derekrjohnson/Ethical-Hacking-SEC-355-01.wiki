@@ -8,4 +8,10 @@
 ![image](https://github.com/user-attachments/assets/f5bd9119-0d9f-4c10-9e72-2c55851dd867)
 
 # Activity 6.1 Password Cracking - Linux
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/6ab2ebbb-d8d6-4a8a-91f5-34134c837c2d)
 
+### Deliverable 2
+In the /etc/shadow file the first $ then number indicates what hashing algorithm is being used. In this case they are all using $6, SHA-512
+
+### Deliverable 3
