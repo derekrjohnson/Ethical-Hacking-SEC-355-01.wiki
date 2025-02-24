@@ -30,6 +30,7 @@ In the /etc/shadow file the first $ then number indicates what hashing algorithm
 ![image](https://github.com/user-attachments/assets/0ef9d9be-4bd4-4347-a669-aa04f01c7b24)
 
 ### Deliverable 7 
+[https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/blob/main/week-6/loot.txt](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/blob/main/week-6/loot.txt)
 
 ### Deliverable 8
 
