@@ -20,8 +20,11 @@ In the /etc/shadow file the first $ then number indicates what hashing algorithm
 
 ### Deliverable 4
 ![image](https://github.com/user-attachments/assets/d5d49a4a-b06a-42a9-9233-a2f198c56266)
+![image](https://github.com/user-attachments/assets/99988254-1e0f-49ed-ab4e-b4ccd0e2b0bb)
 
 ### Deliverable 5
-![image](https://github.com/user-attachments/assets/99988254-1e0f-49ed-ab4e-b4ccd0e2b0bb)
+![image](https://github.com/user-attachments/assets/f317b77d-769c-4b74-a0d4-35b49c888cec)
+![image](https://github.com/user-attachments/assets/35366cd3-e614-40e9-aa65-594019cb30be)
+
 
 
