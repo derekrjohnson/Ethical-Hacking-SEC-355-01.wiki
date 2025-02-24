@@ -33,6 +33,7 @@ In the /etc/shadow file the first $ then number indicates what hashing algorithm
 [https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/blob/main/week-6/loot.txt](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/blob/main/week-6/loot.txt)
 
 ### Deliverable 8
+[https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Password-Cracking](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Password-Cracking)
 
 ### Deliverable 9 - Reflection
 
