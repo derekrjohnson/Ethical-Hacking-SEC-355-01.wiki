@@ -17,3 +17,7 @@ In the /etc/shadow file the first $ then number indicates what hashing algorithm
 ### Deliverable 3
  - **Salt** poPWvLT/CfA/sxS/
  - **Hashed salt+passwd** lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/
+
+### Deliverable 4
+![image](https://github.com/user-attachments/assets/d5d49a4a-b06a-42a9-9233-a2f198c56266)
+
