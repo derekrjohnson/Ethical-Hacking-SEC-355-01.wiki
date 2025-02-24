@@ -15,5 +15,5 @@
 In the /etc/shadow file the first $ then number indicates what hashing algorithm is being used. In this case they are all using $6, SHA-512
 
 ### Deliverable 3
-**Salt** poPWvLT/CfA/sxS/
-**Hashed salt+passwd** lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/
+ - **Salt** poPWvLT/CfA/sxS/
+ - **Hashed salt+passwd** lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/
