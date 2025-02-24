@@ -26,5 +26,14 @@ In the /etc/shadow file the first $ then number indicates what hashing algorithm
 ![image](https://github.com/user-attachments/assets/f317b77d-769c-4b74-a0d4-35b49c888cec)
 ![image](https://github.com/user-attachments/assets/35366cd3-e614-40e9-aa65-594019cb30be)
 
+### Deliverable 6
+![image](https://github.com/user-attachments/assets/0ef9d9be-4bd4-4347-a669-aa04f01c7b24)
+
+### Deliverable 7 
+
+### Deliverable 8
+
+### Deliverable 9 - Reflection
+
 
 
