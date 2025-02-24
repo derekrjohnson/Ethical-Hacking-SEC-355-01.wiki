@@ -36,6 +36,7 @@ In the /etc/shadow file the first $ then number indicates what hashing algorithm
 [https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Password-Cracking](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Password-Cracking)
 
 ### Deliverable 9 - Reflection
-
+ - Using John without specifying a file to reference takes too long and is not realistic.
+ - Make sure rockyou.txt is filtered down to be as lean as possible without leaving out important things.
 
 
