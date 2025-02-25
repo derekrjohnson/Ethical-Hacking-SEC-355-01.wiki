@@ -21,6 +21,7 @@ cewl <target_url> -w <wordlist_output_file>
 
 ## 2. RSMangler
 RSMangler is a tool that modifies password lists with rules to generate new password variants for cracking.
+rsmangler -f <wordlist> -x 12 -m 9 -l -s -e -i -p -u -a --output <output file>
 
 ### Usage:
 ```bash
