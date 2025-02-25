@@ -1,7 +1,7 @@
 # Lab 7.1 - Exploiting Pippin
 ### Deliverable 1
 ![{DA45D336-D5DF-4C38-A72C-B0F617ED47CF}](https://github.com/user-attachments/assets/e8b3a669-590c-427b-81ed-9193a2c3cd1a)
-MediaWiki 1.32.0
+ - MediaWiki 1.32.0
 
 ### Deliverable 2
 ![{D5ABB95C-8133-4A0E-90E5-3716C37B9E2E}](https://github.com/user-attachments/assets/a6460007-c796-418f-bedf-d91e7df93d13)
