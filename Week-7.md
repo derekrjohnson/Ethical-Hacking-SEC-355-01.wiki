@@ -2,17 +2,19 @@
 ### Deliverable 1
 ![{DA45D336-D5DF-4C38-A72C-B0F617ED47CF}](https://github.com/user-attachments/assets/e8b3a669-590c-427b-81ed-9193a2c3cd1a)
  - MediaWiki 1.32.0
+<p>
 This nmap -sV scan returns services and the version number of said service. We can see ftp, ssh, and http are all configured on the host.
 The FTP server allowed anonymous logon with an uploads directory that has full read, write, and execute permissions.
+</p>
 
 ### Deliverable 2
 ![{D5ABB95C-8133-4A0E-90E5-3716C37B9E2E}](https://github.com/user-attachments/assets/a6460007-c796-418f-bedf-d91e7df93d13)
 ![{16E8919B-1B2D-4793-9828-F074EEB1FC90}](https://github.com/user-attachments/assets/fe068f7c-b329-409f-9b6e-30f95b275014)
 ![{D4C56E13-7F40-4AA8-948A-D2D0CFA46180}](https://github.com/user-attachments/assets/996f27ed-4a89-4d72-ab69-6b1fe86e2490)
-Interacting with the services.
+ - Interacting with the services.
 
 ### Deliverable 3
-The two services that stand out to me is ftp and http. FTP is file transfer protocol however, if you are able to listen to the connection the files transferred are not encrypted. Additionally it has a low version number as well as httpd that also has php running.
+ - The two services that stand out to me is ftp and http. FTP is file transfer protocol however, if you are able to listen to the connection the files transferred are not encrypted. Additionally it has a low version number as well as httpd that also has php running.
 
 ### Deliverable 4
 ![deliverable](https://github.com/user-attachments/assets/eb8e0d5d-8dd8-46ea-bc61-d4f19c03746b)
