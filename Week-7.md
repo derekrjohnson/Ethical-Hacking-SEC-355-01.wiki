@@ -18,3 +18,6 @@ The two services that stand out to me is ftp and http. FTP is file transfer prot
 ![{55B94278-2164-471B-837E-FF39A759F47D}](https://github.com/user-attachments/assets/67827583-1a6f-4364-b8fe-892e97fc706d)
  - root and peregrin.took are both accounts of interest
  - **Left off looking through LocalSettings.php**
+
+### Deliverable 6
+![image](https://github.com/user-attachments/assets/f81e4385-7de0-43c6-a95d-d3e7eebc4fff)
