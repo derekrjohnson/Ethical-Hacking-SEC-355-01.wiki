@@ -65,10 +65,8 @@ The above output was copied to my local kali vm on my laptop (more resources) to
 </p>
 
 ### Deliverable 10 - Reflection
-<p>
-The administrator should disable anonymous logon for the FTP server preventing easy access to the system.
-The administrator should handle and check for PHP code execution to prevent accessing the system that way.
-The administrator should move the localsetting.php file to somewhere it can not be seen and change the peregrin.took password to be different from the db. Additionally, the webserver should have its own account to access the db.
-The administrator should not use the same passwords for root and peregrin.took in the db or media wiki.
-The administrator should also disable root logon to prevent direct logon as root.
-</p>
+<p>The administrator should disable anonymous logon for the FTP server preventing easy access to the system.</p>
+<p>The administrator should handle and check for PHP code execution to prevent accessing the system that way.</p>
+<p>The administrator should move the localsetting.php file to somewhere it can not be seen and change the peregrin.took password to be different from the db. Additionally, the webserver should have its own account to access the db.</p>
+<p>The administrator should not use the same passwords for root and peregrin.took in the db or media wiki.</p>
+<p>The administrator should also disable root logon to prevent direct logon as root.</p>
