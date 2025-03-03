@@ -31,3 +31,4 @@ I was able to find the $wgDBuser and $wgDBpassword in LocalSettings.php. I tried
 ### Deliverable 9
 ![image](https://github.com/user-attachments/assets/93a0069b-0630-48ed-8d51-7bd426277de0)
 ![image](https://github.com/user-attachments/assets/5d38983b-65b6-4c07-a04d-a8b8fdd9d83a)
+![image](https://github.com/user-attachments/assets/d2fbd5dc-7f68-4fc5-b653-898216910501)
