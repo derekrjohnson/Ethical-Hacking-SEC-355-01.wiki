@@ -20,4 +20,7 @@ The two services that stand out to me is ftp and http. FTP is file transfer prot
  - **Left off looking through LocalSettings.php**
 
 ### Deliverable 6
+I was able to find the $wgDBuser and $wgDBpassword in LocalSettings.php. I tried the password 1Tookie for the user peregrin.took and it worked!
+
+### Deliverable 7
 ![image](https://github.com/user-attachments/assets/f81e4385-7de0-43c6-a95d-d3e7eebc4fff)
