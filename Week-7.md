@@ -47,6 +47,7 @@ The password used in LocalSettings.php happens to be the password of the peregri
 <p>
 I enumerated the database and the user credentials with the following commands.
 </p>
+
 ```
 mysql -u root -p
 use mediawiki
