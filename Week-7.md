@@ -71,3 +71,13 @@ The above output was copied to my local kali vm on my laptop (more resources) to
 <p>The administrator should move the localsetting.php file to somewhere it can not be seen and change the peregrin.took password to be different from the db. Additionally, the webserver should have its own account to access the db.</p>
 <p>The administrator should not use the same passwords for root and peregrin.took in the db or media wiki.</p>
 <p>The administrator should also disable root logon to prevent direct logon as root.</p>
+
+# Assignment 7.1 Webshells
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/3df9e839-f7cf-4370-b0fa-98df05021846)
+
+### Deliverable 2
+![image](https://github.com/user-attachments/assets/32519fc1-c017-4153-8511-11196a630c7e)
+![image](https://github.com/user-attachments/assets/508359f2-597f-4672-864b-ac1a84e7d5b9)
+![image](https://github.com/user-attachments/assets/75262163-6c2e-4d9d-a9a8-293b64e459ac)
+![image](https://github.com/user-attachments/assets/808bcc7e-fbda-4d75-8136-ccb1b5450b91)
