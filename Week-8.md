@@ -1,3 +1,17 @@
 # Class Activity 8.1 - Weevely
 
 ### Deliverable 1
+![image](https://github.com/user-attachments/assets/88d9b714-184f-4eee-9ad4-a9c9844c5d96)
+
+### Deliverable 2
+![image](https://github.com/user-attachments/assets/ba604226-b742-4f7e-9fe2-30c29f8321a0)
+
+### Deliverable 3
+![image](https://github.com/user-attachments/assets/d3076ad8-88c5-426a-9405-8fe05b160ed8)
+
+### Deliverable 4
+**Weevely Usage**
+```weevely generate <password> <directory>```
+```weevely http://10.0.5.25/<filename>.php <password>```
+**Reflection**
+Weevely is a tool that allows you to create a php backdoor but uses a password to encrypt the communication via the reverse php shell. This is advantageous because when you perform an action like cat /etc/passwd it's encrypted so IDS systems can't detect that action being taken.
