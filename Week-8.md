@@ -10,10 +10,13 @@
 ![image](https://github.com/user-attachments/assets/d3076ad8-88c5-426a-9405-8fe05b160ed8)
 
 ### Deliverable 4
-<p>
 **Weevely Usage**
- - ```weevely generate <password> <directory>```
- - ```weevely http://10.0.5.25/<filename>.php <password>```
-</p>
+
+```weevely generate <password> <directory>```
+
+```weevely http://10.0.5.25/<filename>.php <password>```
+
 **Reflection**
+<p>
 Weevely is a tool that allows you to create a php backdoor but uses a password to encrypt the communication via the reverse php shell. This is advantageous because when you perform an action like cat /etc/passwd it's encrypted so IDS systems can't detect that action being taken.
+</p>
