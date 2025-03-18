@@ -20,3 +20,6 @@
 <p>
 Weevely is a tool that allows you to create a php backdoor but uses a password to encrypt the communication via the reverse php shell. This is advantageous because when you perform an action like cat /etc/passwd it's encrypted so IDS systems can't detect that action being taken.
 </p>
+
+### Class Activity 8.2 - Reverse Shells
+
