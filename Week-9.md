@@ -20,6 +20,18 @@ sqlmap http://127.0.0.1:8090/Less-1?id=1 -D security --dump -T users
 ```
 ![{B91A1E83-AE13-4AB4-8C27-7C62BAA77A27}](https://github.com/user-attachments/assets/16239ce6-7075-4bbd-b14d-747b96ed352e)
 
+**Notes**
+```
+# union allows you to add on to a table another query right, left, or all.
+union
+
+# Group concat allows you to combine the array of results in a string.
+GROUP_CONCAT(table_name)
+
+# +--
+The + in the url is a space and the -- is sql synatx to ignore everything after the --.
+```
+
 
 
 
