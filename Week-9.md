@@ -33,14 +33,14 @@ The + in the url is a space and the -- is sql synatx to ignore everything after 
 ```
 
 # Lab 9.2 - Exploit Gloin
-Target IP Address - 76.223.54.146
-Open Ports - 80 http, 443 tcpwrapped, and an unknown service.
-Discovered Vulnerability
-How you achieved a foothold
-How you achieved root/Administrative level compromise
-User Flag
-Root Flag
-How might the vulnerabilities be mitigated by the systems administrator and developer?
+ - Target IP Address - 76.223.54.146
+ - Open Ports - 80 http, 443 tcpwrapped, and an unknown service.
+ - Discovered Vulnerability
+ - How you achieved a foothold
+ - How you achieved root/Administrative level compromise
+ - User Flag
+ - Root Flag
+ - How might the vulnerabilities be mitigated by the systems administrator and developer?
 
 
 
