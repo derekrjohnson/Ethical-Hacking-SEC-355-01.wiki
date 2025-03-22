@@ -32,6 +32,16 @@ GROUP_CONCAT(table_name)
 The + in the url is a space and the -- is sql synatx to ignore everything after the --.
 ```
 
+# Lab 9.2 - Exploit Gloin
+Target IP Address
+Open Ports
+Discovered Vulnerability
+How you achieved a foothold
+How you achieved root/Administrative level compromise
+User Flag
+Root Flag
+How might the vulnerabilities be mitigated by the systems administrator and developer?
+
 
 
 
