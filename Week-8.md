@@ -26,3 +26,8 @@ Weevely is a tool that allows you to create a php backdoor but uses a password t
 ### Deliverable 1
 ![image](https://github.com/user-attachments/assets/33cccfb6-6241-4f68-b158-7c79e94a6303)
 
+### Deliverable 2
+![image](https://github.com/user-attachments/assets/1a02e264-f7f4-4734-bd3c-2cbf94643941)
+![image](https://github.com/user-attachments/assets/cdf05fae-8b5c-4ae0-b120-e55f826efd0c)
+
+
