@@ -65,7 +65,7 @@ hashcat hash.txt /usr/share/wordlists/rockyou.txt on my personal kali system (it
 ```
  - How you achieved root/Administrative level compromise
 
-With the decrypted administrator password I was able to ssh into the system.
+With the decrypted administrator password I decided to see if the Administrator user might of been configured with the same password as the Administrator user in the database. Luckily for me, this worked and I was able to SSH right into the Administrator user giving me root permissions.
 
 ![image](https://github.com/user-attachments/assets/d6af166d-82ad-42f0-b323-288574de81dd)
  - User Flag
@@ -82,7 +82,10 @@ Then I cd into gloin and then ls to find the user-flag.txt
 ![image](https://github.com/user-attachments/assets/e232261e-f854-4f99-940b-3bbb986ee90f)
 
  - How might the vulnerabilities be mitigated by the systems administrator and developer?
+To mitigate the vulnerabilities the admin would first want to make the database that contains the administrator password hash for the database private and not accessible by the public users. Second, the system admin should not reuse passwords for the Administrator account on the system itself. You could also disable remote login via ssh to the administrator user as well for additional security.
 
+# Deliverable 2 - Reflection
+Finding an exploit that worked on the systems http version was difficult. The one I found was reliant on cgi-bin which dirb reported as not existing when it returned a 443 error. The exploit I found could of lead to remote code execution allowing me to connect via bash shell however, dirb also revealed there were many exposed directories and files from the /entrance_exam directory. This is where I was able to find the database username. Luckily the passwords were the same for the administrator accounts. If the passwords were not the same I would of had to get a reverse shell to the system as user apache then cat /etc/passwd and /etc/shadow to get the hash of the administrator account.
 
 
 
