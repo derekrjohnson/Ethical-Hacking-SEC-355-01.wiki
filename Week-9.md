@@ -51,6 +51,8 @@ The + in the url is a space and the -- is sql synatx to ignore everything after 
 Initial Attempt
 ![image](https://github.com/user-attachments/assets/6283e84f-3d39-45ed-96d2-c967078ffcb7)
 
+This would allow you to leverage cgi-bin to execute remote code. Allowing for me to setup a reverse shell to the target. However, cgi-bin was not on this sytem.
+
 After trying exploit cve-2021-42013.sh for apache 2.4.51 I realized cgi-bin was not on this system. I looked at dirb again. I saw that there is a directory /entrance_exam/db. I navigated there and downloaded the exam_db.db file. In the data I found the hashed administrator credentials.
 
 ![image](https://github.com/user-attachments/assets/69c63fe0-b385-4b77-ae07-aa36c3145680). 
