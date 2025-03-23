@@ -37,6 +37,29 @@ The + in the url is a space and the -- is sql synatx to ignore everything after 
 ```sudo namp -sn 10.0.5.0/24 --dns-servers 10.0.5.22```
  - Open Ports - 22 ssh version 7.7, 443 tcp http apache httpd 2.4.51 openssl 1.1.1 php 7.3.31, ms-wbt-server Microsoft Terminal Services.
  - web page directories
+```
+---- Scanning URL: https://10.0.5.31/ ----
++ https://10.0.5.31/aux (CODE:403|SIZE:300)                                                                                                                                                                                                
++ https://10.0.5.31/cgi-bin/ (CODE:403|SIZE:300)                                                                                                                                                                                           
++ https://10.0.5.31/com1 (CODE:403|SIZE:300)                                                                                                                                                                                               
++ https://10.0.5.31/com2 (CODE:403|SIZE:300)                                                                                                                                                                                               
++ https://10.0.5.31/com3 (CODE:403|SIZE:300)                                                                                                                                                                                               
++ https://10.0.5.31/con (CODE:403|SIZE:300)                                                                                                                                                                                                
+==> DIRECTORY: https://10.0.5.31/dashboard/                                                                                                                                                                                                
++ https://10.0.5.31/examples (CODE:503|SIZE:400)                                                                                                                                                                                           
++ https://10.0.5.31/favicon.ico (CODE:200|SIZE:30894)                                                                                                                                                                                      
+==> DIRECTORY: https://10.0.5.31/img/                                                                                                                                                                                                      
++ https://10.0.5.31/index.php (CODE:302|SIZE:0)                                                                                                                                                                                            
++ https://10.0.5.31/licenses (CODE:403|SIZE:419)                                                                                                                                                                                           
++ https://10.0.5.31/lpt1 (CODE:403|SIZE:300)                                                                                                                                                                                               
++ https://10.0.5.31/lpt2 (CODE:403|SIZE:300)                                                                                                                                                                                               
++ https://10.0.5.31/nul (CODE:403|SIZE:300)                                                                                                                                                                                                
++ https://10.0.5.31/phpmyadmin (CODE:403|SIZE:419)                                                                                                                                                                                         
++ https://10.0.5.31/prn (CODE:403|SIZE:300)                                                                                                                                                                                                
++ https://10.0.5.31/server-info (CODE:403|SIZE:419)                                                                                                                                                                                        
++ https://10.0.5.31/server-status (CODE:403|SIZE:419)                                                                                                                                                                                      
++ https://10.0.5.31/webalizer (CODE:403|SIZE:419) 
+```
  - Discovered Vulnerability
  - How you achieved a foothold
  - How you achieved root/Administrative level compromise
