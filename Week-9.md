@@ -48,12 +48,19 @@ The + in the url is a space and the -- is sql synatx to ignore everything after 
 ![image](https://github.com/user-attachments/assets/642f571b-b341-45c1-a360-86c0fc2f9437)
  - Discovered Vulnerability
 
-After trying exploits for apache 2.4.51 and none of them working I looked at dirb again. I saw that there is a directory /entrance_exam/db. I navigated there and downloaded the exam_db.db file. In the data I found the administrator credentials.
+Initial Attempt
+![image](https://github.com/user-attachments/assets/6283e84f-3d39-45ed-96d2-c967078ffcb7)
 
-![image](https://github.com/user-attachments/assets/69c63fe0-b385-4b77-ae07-aa36c3145680). I decided to try to crack this using hash cack and the rockyou.txt dictionary.
+After trying exploit cve-2021-42013.sh for apache 2.4.51 I realized cgi-bin was not on this system. I looked at dirb again. I saw that there is a directory /entrance_exam/db. I navigated there and downloaded the exam_db.db file. In the data I found the hashed administrator credentials.
+
+![image](https://github.com/user-attachments/assets/69c63fe0-b385-4b77-ae07-aa36c3145680). 
+
+I decided to try to crack this using hash cack and the rockyou.txt dictionary.
  - How you achieved a foothold
 
-I ran ```hashcat hash.txt /usr/share/wordlists/rockyou.txt on my personal kali system (it has more resources for faster cracking.)
+I ran 
+
+```hashcat hash.txt /usr/share/wordlists/rockyou.txt on my personal kali system (it has more resources for faster cracking.)
 
  - How you achieved root/Administrative level compromise
 
