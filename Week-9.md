@@ -60,8 +60,9 @@ I decided to try to crack this using hash cack and the rockyou.txt dictionary.
 
 I ran 
 
-```hashcat hash.txt /usr/share/wordlists/rockyou.txt on my personal kali system (it has more resources for faster cracking.)
-
+```
+hashcat hash.txt /usr/share/wordlists/rockyou.txt on my personal kali system (it has more resources for faster cracking.)
+```
  - How you achieved root/Administrative level compromise
 
 With the decrypted administrator password I was able to ssh into the system.
