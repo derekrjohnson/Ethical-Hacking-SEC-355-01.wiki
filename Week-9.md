@@ -40,20 +40,32 @@ The + in the url is a space and the -- is sql synatx to ignore everything after 
  - web page directories ```dirb https://10.0.5.31/entrance_exam```
 ![image](https://github.com/user-attachments/assets/642f571b-b341-45c1-a360-86c0fc2f9437)
  - Discovered Vulnerability
+<p>
 After trying exploits for apache 2.4.51 and none of them working I looked at dirb again. I saw that there is a directory /entrance_exam/db. I navigated there and downloaded the exam_db.db file. In the data I found the administrator credentials.
+</p>
 ![image](https://github.com/user-attachments/assets/69c63fe0-b385-4b77-ae07-aa36c3145680). I decided to try to crack this using hash cack and the rockyou.txt dictionary.
  - How you achieved a foothold
+<p>
 I ran ```hashcat hash.txt /usr/share/wordlists/rockyou.txt on my personal kali system (it has more resources for faster cracking.)
+</p>
  - How you achieved root/Administrative level compromise
+<p>
 With the decrypted administrator password I was able to ssh into the system.
+</p>
 ![image](https://github.com/user-attachments/assets/d6af166d-82ad-42f0-b323-288574de81dd)
  - User Flag
+<p>
 Navigating to the C:\Users directory I run an LS.
+</p>
 ![image](https://github.com/user-attachments/assets/6b0ac764-7a04-415a-b5c2-5296a37f2140)
+<p>
 Then I cd into gloin and then ls to find the user-flag.txt
+</p>
 ![image](https://github.com/user-attachments/assets/6d78a2bb-009a-447a-8072-8669ecbe0c6a)
  - Root Flag
+
 ![image](https://github.com/user-attachments/assets/e232261e-f854-4f99-940b-3bbb986ee90f)
+
  - How might the vulnerabilities be mitigated by the systems administrator and developer?
 
 
