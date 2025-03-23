@@ -36,6 +36,7 @@ The + in the url is a space and the -- is sql synatx to ignore everything after 
  - Target IP Address - 10.0.5.31
 ```sudo namp -sn 10.0.5.0/24 --dns-servers 10.0.5.22```
  - Open Ports - 22 ssh version 7.7, 443 tcp http apache httpd 2.4.51 openssl 1.1.1 php 7.3.31, ms-wbt-server Microsoft Terminal Services.
+```nmap -sV 10.0.5.31```
  - web page directories
 ```
 ---- Scanning URL: https://10.0.5.31/ ----
