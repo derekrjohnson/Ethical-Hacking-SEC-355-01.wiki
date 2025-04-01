@@ -17,4 +17,5 @@
 
 ### Deliverable 4
 ![image](https://github.com/user-attachments/assets/ae28a28f-c0a2-4a87-a0f0-30d2eba7ebe7)
+
 ```find / -type f -perm -4755 -type f 2> /dev/null```
