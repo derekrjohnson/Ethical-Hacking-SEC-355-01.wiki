@@ -10,3 +10,6 @@
 <p>r-x = 401 = 5</p>
 <p>755 </p>
 
+### Deliverable 3
+![image](https://github.com/user-attachments/assets/099a9df6-e914-4d08-bf5a-d86a527cd73a)
+
