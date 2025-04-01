@@ -31,3 +31,8 @@
 ```find / -perm -4755 -type f 2> /dev/null```
 <p>This find command searches all directories given the / with -type meaning file type and -perm -4755 telling it to look for files with that permission. 2> /dev/null ignores all errors.</p>
 
+# Lab 10.2 - Exploiting Nancurinir
+
+### Part 1 - Investigation
+
+
