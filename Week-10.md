@@ -18,4 +18,5 @@
 ### Deliverable 4
 ![image](https://github.com/user-attachments/assets/ae28a28f-c0a2-4a87-a0f0-30d2eba7ebe7)
 
-```find / -type f -perm -4755 -type f 2> /dev/null```
+```find / -perm -4755 -type f 2> /dev/null```
+<p>This find command searches all directories given the / with -type meaning file type and -perm -4755 telling it to look for files with that permission. 2> /dev/null ignores all errors.</p>
