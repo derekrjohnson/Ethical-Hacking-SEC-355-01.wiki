@@ -20,3 +20,6 @@
 
 ```find / -perm -4755 -type f 2> /dev/null```
 <p>This find command searches all directories given the / with -type meaning file type and -perm -4755 telling it to look for files with that permission. 2> /dev/null ignores all errors.</p>
+
+### Deliverable 5
+![{8B902B02-5F29-4D4C-BDF7-E437C1B0E740}](https://github.com/user-attachments/assets/389d502b-1447-4ecd-9f77-e27cf0d95213)
