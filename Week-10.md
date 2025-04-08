@@ -40,6 +40,9 @@ Target IP Address: nancurunir.shire.org 10.0.5.28
 ![{198B7C01-46DC-4372-BED7-AD59A86BC25E}](https://github.com/user-attachments/assets/51cd261b-e5c3-48ae-a927-379322300e6f)
 
 Open Ports
+
+![{4F0A6005-795A-4BFD-BF66-57B18C98EE30}](https://github.com/user-attachments/assets/48f2ef62-9381-441c-a979-5e81d3e92f5d)
+
 Discovered Vulnerabilities
 How you achieved a foothold
 How you achieved root/Administrative level compromise
