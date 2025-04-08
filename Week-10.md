@@ -67,5 +67,13 @@ With that password I am able to su to gandalf. In doing so I loose my interactiv
 Now I can run sudo su enter the password again and achieve the root user!
 
 ### User Flag
+
+![{44E34C9C-78E1-4ED9-A57A-4D9D05D3396F}](https://github.com/user-attachments/assets/9d7c7646-afe1-4d53-ba09-e6424308b444)
+
 ### Root Flag
+
+![{8EC49C68-3B1E-403C-BA66-4063025628F5}](https://github.com/user-attachments/assets/67cee90b-47a2-4cc6-8e1b-1d3453a74d81)
+
 ### How might the vulnerabilities be mitigated by the system administrator?
+
+
