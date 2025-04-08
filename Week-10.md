@@ -39,11 +39,11 @@ Target IP Address: nancurunir.shire.org 10.0.5.28
 
 ![{198B7C01-46DC-4372-BED7-AD59A86BC25E}](https://github.com/user-attachments/assets/51cd261b-e5c3-48ae-a927-379322300e6f)
 
-Open Ports
+### Open Ports
 
 ![{4F0A6005-795A-4BFD-BF66-57B18C98EE30}](https://github.com/user-attachments/assets/48f2ef62-9381-441c-a979-5e81d3e92f5d)
 
-Discovered Vulnerabilities
+### Discovered Vulnerabilities
 
 <p>
 In the alt text of the GIF is the password 'shallnotpass' for user gandalf. When running dirb on 10.0.5.28 I found the phpmyadmin page where you log in.
@@ -54,7 +54,10 @@ Exploit 50457 allows you to execute remote code on the target. It is a python sc
 Example: {} 192.168.56.65 8080 /phpmyadmin username password whoami. [https://www.exploit-db.com/exploits/50457](https://www.exploit-db.com/exploits/50457)
 </p>
 
-How you achieved a foothold
+### How you achieved a foothold
+
+My foothold was achieved via bash reverse shell. [https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Week-8#deliverable-5](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Week-8#deliverable-5)
+
 How you achieved root/Administrative level compromise
 User Flag
 Root Flag
