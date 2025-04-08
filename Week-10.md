@@ -56,7 +56,10 @@ Example: {} 192.168.56.65 8080 /phpmyadmin username password whoami. [https://ww
 
 My foothold was achieved via bash reverse shell. [https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Week-8#deliverable-5](https://github.com/derekrjohnson/Ethical-Hacking-SEC-355-01/wiki/Week-8#deliverable-5)
 
-How you achieved root/Administrative level compromise
-User Flag
-Root Flag
-How might the vulnerabilities be mitigated by the system administrator?
+### How you achieved root/Administrative level compromise
+
+I went back to the phpmyadmin page, [http://10.0.5.28/phpmyadmin/sql.php?db=mysql&table=user](http://10.0.5.28/phpmyadmin/sql.php?db=mysql&table=user), to try to find password hashes associated with user accounts on the system. I found the hash for the root user and leveraged [https://crackstation.net](https://crackstation.net). The cracked hash is gandalfthewhite!
+
+### User Flag
+### Root Flag
+### How might the vulnerabilities be mitigated by the system administrator?
