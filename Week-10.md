@@ -44,6 +44,11 @@ Open Ports
 ![{4F0A6005-795A-4BFD-BF66-57B18C98EE30}](https://github.com/user-attachments/assets/48f2ef62-9381-441c-a979-5e81d3e92f5d)
 
 Discovered Vulnerabilities
+
+<p>
+In the alt text of the GIF is the password 'youshallnotpass' for user gandalf. When running dirb on 10.0.5.28 I found the phpmyadmin page where you log in.
+</p>
+
 How you achieved a foothold
 How you achieved root/Administrative level compromise
 User Flag
