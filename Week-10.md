@@ -76,4 +76,4 @@ Now I can run sudo su enter the password again and achieve the root user!
 
 ### How might the vulnerabilities be mitigated by the system administrator?
 
-
+The first issue was that the password for gandalf user on phpmyadmin page was very insecure, there was no mfa either. Once I had those credentials I can run the python exploit that allows you to run remote code on the system. This allowed me to make a reverse shell. The admin could of also block any traffic inbound and outbound except port 80 and 22 for ssh and http this would make it a lot more difficult to achieve a reverse shell. In terms of elevating permissions, having a more secure password, ubi keys, mfa, or any form of stronger authentication would prevent the user from simply su to gandalf and then run a sudo su. Additionally, you could monitor and alert on activity such as reverse shell commands and accessing the root user. Python is also not being used by this system so it should not be installed on to it.
