@@ -49,6 +49,11 @@ Discovered Vulnerabilities
 In the alt text of the GIF is the password 'shallnotpass' for user gandalf. When running dirb on 10.0.5.28 I found the phpmyadmin page where you log in.
 </p>
 
+<p>
+Exploit 50457 allows you to execute remote code on the target. It is a python script that makes a connection to php my admin given the username and password. Usage: {} [ipaddr] [port] [path] [username] [password] [command]
+Example: {} 192.168.56.65 8080 /phpmyadmin username password whoami. [https://www.exploit-db.com/exploits/50457](https://www.exploit-db.com/exploits/50457)
+</p>
+
 How you achieved a foothold
 How you achieved root/Administrative level compromise
 User Flag
