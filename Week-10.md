@@ -58,7 +58,13 @@ My foothold was achieved via bash reverse shell. [https://github.com/derekrjohns
 
 ### How you achieved root/Administrative level compromise
 
-I went back to the phpmyadmin page, [http://10.0.5.28/phpmyadmin/sql.php?db=mysql&table=user](http://10.0.5.28/phpmyadmin/sql.php?db=mysql&table=user), to try to find password hashes associated with user accounts on the system. I found the hash for the root user and leveraged [https://crackstation.net](https://crackstation.net). The cracked hash is gandalfthewhite!
+I went back to the phpmyadmin page, [http://10.0.5.28/phpmyadmin/sql.php?db=mysql&table=user](http://10.0.5.28/phpmyadmin/sql.php?db=mysql&table=user), to try to find password hashes associated with user accounts on the system. I found the hash for the root user and leveraged [https://crackstation.net](https://crackstation.net). The cracked hash is gandalfthewhite.
+
+With that password I am able to su to gandalf. In doing so I loose my interactive shell so, I use the following python to get an interactive shell back again.
+
+```python3 -c 'import pty; pty.spawn("/bin/bash")'```
+
+Now I can run sudo su enter the password again and achieve the root user!
 
 ### User Flag
 ### Root Flag
