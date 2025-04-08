@@ -35,7 +35,7 @@
 
 ### Part 1 - Investigation
 
-Target IP Address: nancurunir.shire.org
+Target IP Address: nancurunir.shire.org 10.0.5.28
 
 ![{198B7C01-46DC-4372-BED7-AD59A86BC25E}](https://github.com/user-attachments/assets/51cd261b-e5c3-48ae-a927-379322300e6f)
 
