@@ -46,7 +46,7 @@ Open Ports
 Discovered Vulnerabilities
 
 <p>
-In the alt text of the GIF is the password 'youshallnotpass' for user gandalf. When running dirb on 10.0.5.28 I found the phpmyadmin page where you log in.
+In the alt text of the GIF is the password 'shallnotpass' for user gandalf. When running dirb on 10.0.5.28 I found the phpmyadmin page where you log in.
 </p>
 
 How you achieved a foothold
