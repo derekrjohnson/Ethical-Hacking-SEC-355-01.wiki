@@ -36,7 +36,9 @@
 ### Part 1 - Investigation
 
 Target IP Address: nancurunir.shire.org
+<p>
 ![{198B7C01-46DC-4372-BED7-AD59A86BC25E}](https://github.com/user-attachments/assets/51cd261b-e5c3-48ae-a927-379322300e6f)
+</p>
 
 Open Ports
 Discovered Vulnerabilities
